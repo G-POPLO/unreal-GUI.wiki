@@ -10,9 +10,3 @@ Card-based design is a UI pattern that presents content in rectangular container
 
 
 
-## Next Steps
-
-- [Architecture](Architecture.md): Learn about the project's architecture
-- [Converters](Converters.md): Reference for all value converters
-- [Commands](Commands.md): Explore the command-line tools
-- [Development Guidelines](Development-Guidelines.md): Coding standards and contribution guidelines

@@ -152,8 +152,3 @@ Settings are managed through a combination of:
 - `JsonConfig.cs`: JSON-based configuration for Unreal Engine paths and other dynamic settings
 - `IniConfig.cs`: INI-based configuration for additional settings
 
-## Next Steps
-
-- [Card Design](Card-Design.md): Learn about the card-based UI design
-- [Converters](Converters.md): Reference all available value converters
-- [Commands](Commands.md): Explore the command-line tools

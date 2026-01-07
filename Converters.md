@@ -8,8 +8,3 @@ Value converters implement either `IValueConverter` or `IMultiValueConverter` in
 
 
 
-## Next Steps
-
-- [Architecture](Architecture.md): Learn about the project's architecture
-- [Commands](Commands.md): Explore the command-line tools
-- [Card Design](Card-Design.md): Understand the card-based UI design
